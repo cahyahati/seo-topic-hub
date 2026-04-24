@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+html, body { background: #0b1020; color: #e6ebff; }
+
+.btn { @apply px-4 py-2 rounded-md border border-slate-700 bg-slate-800 hover:bg-slate-700 text-sm transition; }
+.btn-primary { @apply px-4 py-2 rounded-md bg-indigo-500 hover:bg-indigo-400 text-white text-sm font-medium transition; }
+.btn-danger { @apply px-4 py-2 rounded-md bg-rose-600 hover:bg-rose-500 text-white text-sm transition; }
+.input { @apply w-full px-3 py-2 rounded-md bg-slate-800 border border-slate-700 text-sm focus:outline-none focus:border-indigo-400; }
+.label { @apply block text-xs text-slate-400 mb-1; }
+.panel { @apply bg-slate-900/60 border border-slate-800 rounded-xl p-5; }
+.badge { @apply inline-flex px-2 py-0.5 rounded-full text-[11px] font-semibold; }
+.tag { @apply inline-flex px-2 py-0.5 rounded bg-slate-800 text-slate-300 text-xs mr-1 mb-1; }
